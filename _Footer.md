@@ -1,1 +1,1 @@
-ㄹ
+All rights reserved
